@@ -13,7 +13,8 @@
 ### 2.2. Идентификация SSH-ключом
 Сгенерирован ключ `ed25519`, запущен `ssh-agent`, ключ добавлен в агент. Публичный ключ скопирован и успешно добавлен в профиль на GitHub для безопасной аутентификации.
 
-<img width="948" height="541" alt="image" src="https://github.com/user-attachments/assets/d7caf040-77af-472e-900e-3c42d8b0f169" />
+<img width="974" height="636" alt="image" src="https://github.com/user-attachments/assets/0771fb2d-5422-4ac9-84cf-f7fdaf3c902e" />
+
 <img width="974" height="246" alt="image" src="https://github.com/user-attachments/assets/bdf13c3d-b652-48e9-9255-e2563d91dd55" />
 
 ### 2.3. Создание локального репозитория
