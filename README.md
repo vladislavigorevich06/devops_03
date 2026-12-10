@@ -19,7 +19,8 @@
 ### 2.3. Создание локального репозитория
 Создан каталог `devops_03`, инициализирован репозиторий (`git init`), добавлен файл `README.md`, выполнен первый коммит.
 
-<img width="974" height="405" alt="image" src="https://github.com/user-attachments/assets/16b7e1df-ed6f-4368-96d3-d42830a64de4" />
+<img width="960" height="678" alt="image" src="https://github.com/user-attachments/assets/b1827d28-5767-4769-97fc-11577a954a4b" />
+
 
 
 ### 2.4. Возникновение и разрешение конфликта слияния
