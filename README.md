@@ -26,7 +26,8 @@
 ### 2.4. Возникновение и разрешение конфликта слияния
 Внесены изменения в локальную версию файла и в версию на GitHub. При попытке `push` получен отказ. Выполнен `git pull --rebase origin main`, возник конфликт слияния в `README.md`. Конфликт был разрешен вручную в редакторе `nano`.
 
-<img width="974" height="827" alt="image" src="https://github.com/user-attachments/assets/01e17dc9-6822-4bec-b70c-e9ca9c3199db" />
+<img width="974" height="827" alt="image" src="https://github.com/user-attachments/assets/35c9152e-ce84-47e4-90b9-6fa93c1b0d0e" />
+
 
 ### 2.5. Работа с ветками
 Создана ветка `FEAT-123` (`git checkout -b FEAT-123`), в неё внесены изменения и сделан коммит. Затем выполнен переход обратно в ветку `main` (`git checkout main`) и слияние изменений (`git merge FEAT-123`). Все изменения синхронизированы с удаленным репозиторием.
