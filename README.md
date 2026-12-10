@@ -19,7 +19,8 @@
 ### 2.3. Создание локального репозитория
 Создан каталог `devops_03`, инициализирован репозиторий (`git init`), добавлен файл `README.md`, выполнен первый коммит.
 
-<img width="960" height="678" alt="image" src="https://github.com/user-attachments/assets/3242c31a-d6a5-4f06-b553-a7f82d619e5f" />
+<img width="974" height="405" alt="image" src="https://github.com/user-attachments/assets/16b7e1df-ed6f-4368-96d3-d42830a64de4" />
+
 
 ### 2.4. Возникновение и разрешение конфликта слияния
 Внесены изменения в локальную версию файла и в версию на GitHub. При попытке `push` получен отказ. Выполнен `git pull --rebase origin main`, возник конфликт слияния в `README.md`. Конфликт был разрешен вручную в редакторе `nano`.
